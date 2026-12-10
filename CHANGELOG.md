@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.13](https://github.com/mdn/watify/compare/v1.1.12...v1.1.13) (2026-12-10)
+
+
+### Miscellaneous
+
+* **deps:** bump wat from 1.263.0 to 1.264.0 in the cargo group ([#129](https://github.com/mdn/watify/issues/129)) ([fd85081](https://github.com/mdn/watify/commit/fd85081b52d985a1ae4586fcbfd313c522b15b6a))
+
 ## [1.1.12](https://github.com/mdn/watify/compare/v1.1.11...v1.1.12) (2026-11-04)
 
 
