@@ -19,7 +19,7 @@ wasm-pack build --release --target web
 ```bash
 # Serve this directory for testing. (python server used in the example, 
 # but any web server will do).
-# This will server the index.html file in the root of the directory.
+# This will serve the index.html file in the root of the directory.
 # There will only be output in the console if you load the page.
 python3 -m http.server
 ```
